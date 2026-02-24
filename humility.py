@@ -1,2 +1,3 @@
 behumble
-prinnt"hello gsma"
+print"hello gsma"
+
